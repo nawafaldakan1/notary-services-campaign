@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>صروح الوثاق — خدمات التوثيق</title>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1f2d5c;      /* logo / site navy */
+    --navy-deep:#14204a;
+    --bronze:#988358;    /* site button colour */
+    --bronze-soft:#c9b78f;
+    --paper:#ffffff;
+    --mist:#f2f4f8;
+    --line:#dcdfe7;
+    --slate:#4b5568;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1350px}
+  body{font-family:Cairo,sans-serif;color:var(--navy);background:var(--paper);-webkit-font-smoothing:antialiased}
+  .poster{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--paper)}
+
+  /* top: logo + new service tag */
+  .top{height:220px;display:flex;align-items:center;justify-content:space-between;padding:0 70px}
+  .logo{width:270px;height:179px;background:url(https://sruhalwthaq-lawfirm.sa/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-13-at-12.39.24_6104804d.jpg) center/cover no-repeat;
+        mix-blend-mode:multiply}
+  .tag{align-self:flex-end;margin-bottom:0;background:var(--bronze);color:#fff;font-weight:700;font-size:24px;
+       padding:16px 30px 18px;border-radius:14px 14px 0 0}
+
+  /* navy band */
+  .band{position:relative;background:var(--navy);color:#fff;padding:38px 70px 44px}
+  .band .now{font-family:Alexandria,sans-serif;font-weight:500;font-size:44px;color:var(--bronze-soft);line-height:1}
+  .band h1{font-family:Alexandria,sans-serif;font-weight:800;font-size:112px;line-height:1.2;white-space:nowrap;margin-top:6px}
+  .band .sub{font-size:28px;font-weight:600;margin-top:10px;color:#e6e9f2}
+  /* faint enlarged scale mark, cropped off the band edge */
+  .band::after{content:"";position:absolute;left:-90px;top:-40px;width:460px;height:410px;opacity:.07;
+    background:url(https://sruhalwthaq-lawfirm.sa/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-13-at-12.39.24_6104804d.jpg) 50% 20%/220% auto no-repeat;
+    filter:invert(1) grayscale(1) contrast(4);mix-blend-mode:screen}
+
+  /* body */
+  .content{padding:44px 70px 0}
+  .lead{font-size:25px;line-height:1.75;color:var(--slate);max-width:720px;text-wrap:balance}
+  .lead strong{color:var(--navy);font-weight:700}
+
+  .services{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;margin-top:26px}
+  .services li{display:flex;align-items:center;gap:18px;padding:21px 0;border-bottom:1px solid var(--line)}
+  .services li:nth-child(-n+2){border-top:2px solid var(--navy)}
+  .services svg{flex:none;width:46px;height:46px;stroke:var(--bronze);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .services b{display:block;font-size:24px;font-weight:700;line-height:1.3}
+  .services span{display:block;font-size:19px;color:var(--slate);line-height:1.35}
+
+  /* notary signature block */
+  .notary{display:flex;align-items:center;gap:30px;margin-top:38px}
+  .seal{flex:none;width:136px;height:136px}
+  .notary .role{font-size:21px;color:var(--slate);font-weight:600}
+  .notary .name{font-family:Alexandria,sans-serif;font-size:38px;font-weight:700;line-height:1.25}
+  .notary .lic{font-size:21px;color:var(--slate);margin-top:4px}
+  .notary .lic bdi{color:var(--navy);font-weight:800;font-size:24px;letter-spacing:.5px}
+
+  /* contacts */
+  footer{position:absolute;bottom:0;left:0;right:0;height:132px;background:var(--navy-deep);color:#fff;
+    display:flex;align-items:center;justify-content:space-between;padding:0 70px}
+  .c{display:flex;align-items:center;gap:14px}
+  .c svg{width:30px;height:30px;stroke:var(--bronze-soft);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .c small{display:block;font-size:17px;color:#b9c0d6;line-height:1.2}
+  .c bdi{display:block;font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.25}
+  .c.web bdi{font-size:22px;font-weight:700;letter-spacing:0}
+  .c.addr bdi{font-size:24px}
+  .sep{width:1px;height:62px;background:rgba(255,255,255,.18)}
+</style>
+</head>
+<body>
+<div class="poster">
+
+  <div class="top">
+    <div class="logo" role="img" aria-label="شركة صروح الوثاق للمحاماة والاستشارات القانونية"></div>
+    <div class="tag">إضافة خدمة جديدة</div>
+  </div>
+
+  <section class="band">
+    <div class="now">الآن..</div>
+    <h1>خدمات التوثيق</h1>
+    <p class="sub">ضمن خدمات شركة صروح الوثاق</p>
+  </section>
+
+  <div class="content">
+    <p class="lead">نقدّم خدمات التوثيق <strong>المعتمدة</strong> للأفراد والشركات بمهنية عالية، ووفق الأنظمة واللوائح المعمول بها.</p>
+
+    <ul class="services">
+      <li>
+        <svg viewBox="0 0 48 48"><path d="M28 6H13a3 3 0 0 0-3 3v30a3 3 0 0 0 3 3h12"/><path d="M16 16h12M16 23h8"/><path d="M38 23l-11 11-2 6 6-2 11-11a2.8 2.8 0 0 0-4-4z"/></svg>
+        <div><b>إصدار وتوثيق الوكالات</b><span>للأفراد والشركات، أو فسخها</span></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48"><path d="M6 22 24 8l18 14"/><path d="M11 19v21h26V19"/><path d="M20 40V29h8v11"/></svg>
+        <div><b>إفراغ العقارات</b><span>بيع – هبة</span></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48"><path d="M6 22 24 8l18 14"/><path d="M11 19v21h11"/><rect x="27" y="29" width="15" height="12" rx="2"/><path d="M30.5 29v-3.5a4 4 0 0 1 8 0V29"/></svg>
+        <div><b>توثيق وفك الرهن العقاري</b></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48"><rect x="10" y="9" width="28" height="33" rx="3"/><path d="M18 9V6h12v3"/><path d="M17 26l5 5 9-10"/></svg>
+        <div><b>تصحيح الرهن العقاري</b></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48"><path d="M8 42V9a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v33"/><path d="M28 18h10a2 2 0 0 1 2 2v22"/><path d="M5 42h38M14 15h8M14 22h8M14 29h8M34 26v.01M34 33v.01"/></svg>
+        <div><b>توثيق عقود الشركات</b></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48"><path d="M27 6H13a3 3 0 0 0-3 3v30a3 3 0 0 0 3 3h9"/><path d="M16 16h12M16 23h6"/><circle cx="34" cy="28" r="7"/><path d="M30.5 34l-2 8 5.5-2.5 5.5 2.5-2-8"/></svg>
+        <div><b>توثيق الإقرار بالدين</b><span>أو سداده، أو التنازل عنه</span></div>
+      </li>
+    </ul>
+
+    <div class="notary">
+      <svg class="seal" viewBox="0 0 160 160" aria-hidden="true">
+        <circle cx="80" cy="80" r="76" fill="none" stroke="#988358" stroke-width="2.5"/>
+        <circle cx="80" cy="80" r="70" fill="none" stroke="#988358" stroke-width="1" stroke-dasharray="2 3"/>
+        <circle cx="80" cy="80" r="62" fill="none" stroke="#988358" stroke-width="10" stroke-dasharray="1.2 4.6" opacity=".55"/><circle cx="80" cy="80" r="50" fill="none" stroke="#988358" stroke-width="1.2"/>
+        <g fill="none" stroke="#1f2d5c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(46 43) scale(1.42)">
+          <path d="M24 4v42M12 46h24M6 12h36M6 12 0 26a6 6 0 0 0 12 0L6 12zM42 12l-6 14a6 6 0 0 0 12 0l-6-14z"/>
+        </g>
+      </svg>
+      <div>
+        <div class="role">المحامي والموثّق</div>
+        <div class="name">فؤاد بن عبدالرحمن الدكان</div>
+        <div class="lic">رقم رخصة التوثيق: <bdi>48/113165</bdi></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="c">
+      <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+      <div><small>اتصال وواتساب</small><bdi>0566933766</bdi></div>
+    </div>
+    <div class="sep"></div>
+    <div class="c web">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+      <div><small>الموقع الإلكتروني</small><bdi>sruhalwthaq-lawfirm.sa</bdi></div>
+    </div>
+    <div class="sep"></div>
+    <div class="c addr">
+      <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+      <div><small>العنوان الوطني المختصر</small><bdi>RAJA8682</bdi></div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

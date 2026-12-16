@@ -1,0 +1,13 @@
+:root{
+  --navy:#1f2d5c; --navy-deep:#14204a; --bronze:#988358; --bronze-soft:#c9b78f;
+  --paper:#ffffff; --mist:#f3f4f8; --line:#dcdfe7; --slate:#4b5568;
+  --logo:url(https://sruhalwthaq-lawfirm.sa/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-13-at-12.39.24_6104804d.jpg);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Cairo,sans-serif;color:var(--navy);background:var(--paper);-webkit-font-smoothing:antialiased}
+.poster{position:relative;overflow:hidden;background:var(--paper)}
+.logo{background:var(--logo) center/cover no-repeat;mix-blend-mode:multiply}
+/* white version of the logo for navy grounds */
+.logo-w{background:var(--logo) center/cover no-repeat;filter:invert(1) grayscale(1) contrast(1.6);mix-blend-mode:screen}
+.ic{flex:none;stroke:var(--bronze);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+bdi{unicode-bidi:isolate}
