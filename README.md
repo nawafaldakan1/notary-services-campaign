@@ -1,16 +1,20 @@
 <div dir="rtl">
 
-# حملة إطلاق خدمات التوثيق: أربعة تصاميم وريلز
+# صروح الوثاق: حملة إطلاق خدمات التوثيق
 
-مشروع طالب في التصميم الرقمي: إعادة تصميم إعلان «خدمات التوثيق» لشركة صروح الوثاق للمحاماة، من صورة واحدة مزدحمة إلى حملة متناسقة من أربعة تصاميم ومقطع ريلز بتعليق صوتي سعودي.
+حملة رقمية لشركة صروح الوثاق للمحاماة والاستشارات القانونية، تعلن إضافة خدمات التوثيق إلى خدماتها. تضم أربعة تصاميم لمنصات التواصل ومقطع ريلز بتعليق صوتي سعودي، وسُلّمت للمكتب لاستخدامها في التعريف بالخدمة.
+
+| العميل | نوع العمل | المخرجات |
+|---|---|---|
+| شركة صروح الوثاق للمحاماة | تصميم إعلاني وموشن جرافيك | 3 منشورات، ستوري، ريلز 42 ثانية |
 
 <p align="center"><a href="assets/reel.mp4"><img src="assets/reel-preview.gif" width="300" alt="معاينة متحركة لريلز خدمات التوثيق"></a></p>
 
 المعاينة مسرّعة وبدون صوت. [شاهد الريلز كاملاً بالصوت](assets/reel.mp4) (42 ثانية، 1080×1920).
 
-## التحدي
+## نقطة البداية
 
-الإعلان الأصلي جمع اسم الموثّق وست خدمات وبيانات التواصل فوق خلفية داكنة بتدرجات ذهبية وصور ختم ومكتب، فتنافست العناصر على الانتباه. المطلوب كان:
+الإعلان السابق جمع اسم الموثّق وست خدمات وبيانات التواصل فوق خلفية داكنة بتدرجات ذهبية وصور ختم ومكتب، فتنافست العناصر على الانتباه. الهدف من الحملة:
 
 - الالتزام بهوية موقع الشركة.
 - تصميم هادئ لا يبدو قالباً جاهزاً.
@@ -57,9 +61,9 @@
 
 </div>
 
-## English summary
+## Sruhalwthaq Law Firm: notary services launch campaign
 
-A student digital design project that reworks a law firm's notary services ad into a consistent campaign: four social designs and a 42-second vertical reel with a Saudi Arabic voiceover.
+A digital campaign announcing the firm's new notary services, delivered to the firm for its own use. It replaces a single crowded ad with four social designs and a 42-second vertical reel with a Saudi Arabic voiceover.
 
 - **Identity:** colours and typefaces taken from the firm's website.
 - **Formats:** three 4:5 posts, one 9:16 story and one 9:16 reel.
